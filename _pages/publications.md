@@ -126,6 +126,7 @@ author_profile: true
 <h1 style="font-size:22px">Patents:</h1>
 <ol>
    <li>X. Zhang, <b>P. Kar</b>, C. F. Kwong, D. Chieng, and A. G. Manzanares, “Post-quantum secure transmission methods, systems, devices and media for 5G user plane”, <i>PCT patent</i> filed on 15th April 2026 (Patent no: PCT/CN2026/097720)</li>
+   <li>X. Zhang, <b>P. Kar</b>, C. F. Kwong, D. Chieng, and A. G. Manzanares, “Method and System for 5G Secure Communication Based on Post-Quantum Key Encapsulation and Signatures”, <i>Chinese patent</i> <b>granted</b> on 30th November 2026 (Patent no: 202611592775.1)</li>
    <li>Q. Mao, A. G. Bellotti, <b>P. Kar</b>, “A method and system for document image repair”, <i>Chinese patent</i> <b>granted</b> on 26th October 2026 (Patent no: 202511575672.X)</li>
    <li>Q. Mao, A. G. Bellotti, <b>P. Kar</b>, “An enhanced method and system for text recognition in document images”, <i>Chinese patent</i> <b>granted</b> on 12th October 2026 (Patent no: 202511592626.0)</li>
    <li>X. Zhang, <b>P. Kar</b>, C. F. Kwong, D. Chieng, and A. G. Manzanares, “Post-quantum secure transmission methods, systems, devices and media for 5G user plane”, <i>Chinese patent</i> <b>granted</b> on 11th September 2026 (Patent no: 202511629269.0)</li>
