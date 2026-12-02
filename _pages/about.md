@@ -25,6 +25,8 @@ redirect_from:
 <!--YOUR SCROLL CONTENT HERE-->
 <p align="left" class="infotxt" >
 
+[November, 2026] Our Chinese patent titled "<b>Method and System for 5G Secure Communication Based on Post-Quantum Key Encapsulation and Signatures</b>" was <b>granted</b> on 30th November 2026.
+<br><br>
 [October, 2026] Delivered a <b>Keynote Speech</b> titled “Intelligent Traffic Prediction by Combining Weather and Road Traffic Condition Information: A Deep Learning-Based Approach” at the International Conference on Artificial Intelligence, New Materials and New Energy (AINMNE 2026), Xiangtan, China, on 24th October 2026
 <br><br>
 [Oct, 2026] Our paper titled "MDI-QKD-Assisted Quantum-Safe User Plane for 5G and Beyond Networks" has been <b>accepted</b> for publication in <b>SEQUENCE 2026</b>, Ostrava, Czech Republic.
@@ -45,7 +47,7 @@ redirect_from:
 <br><br>
 [April, 2026] Delivered a <b>Plenary Speech</b> titled “Blockchain-based Distributed Web Management” at the 10th International Conference on Decision Science and Management (ICDSM 2026), Hong Kong, China, on 25th April 2026
 <br><br>
-[March, 2026] My project titled "AI-driven personalized learning paths" has been awarded the China University Industry-University-Research Innovation Fund for the AI+Cybersecurity Governance Technology Special Project research grant from the Ministry of Education China, Sail New Technology (Beijing) Co. Ltd., and Qi An Xin Technology Group Co. Ltd. 
+[March, 2026] My project titled "AI-driven personalized learning paths" has been awarded the China University Industry-University-Research Innovation Fund for the AI+Cybersecurity Governance Technology Special Project research grant from the Ministry of Education of China, Sail New Technology (Beijing) Co. Ltd., and Qi An Xin Technology Group Co. Ltd. 
 <br><br>
 [January, 2026] Received <b>Faculty Star in Building International Network</b> award from the Faculty of Science and Engineering, University of Nottingham Ningbo China.
 <br><br>
@@ -71,7 +73,7 @@ redirect_from:
 <br><br>
 [February, 2025] Joined as the <b>Director of Academic Development and Outreach</b>, Faculty of Science and Engineering, University of Nottingham Ningbo China.
 <br><br>
-[February, 2025] Our Chinese patent titled "<b>A text image repair method, device and storage medium</b>" has been <b>granted</b> on 27th February 2025.
+[February, 2025] Our Chinese patent titled "<b>A text image repair method, device and storage medium</b>" was <b>granted</b> on 27th February 2025.
 <br><br>
 [February, 2025] Joined as an <b>Editorial Board Member</b> in <i>International Journal of Applied Pattern Recognition</i> (Impact factor: 1.1), InderScience
 <br><br>
