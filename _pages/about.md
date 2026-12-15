@@ -27,6 +27,8 @@ redirect_from:
 
 [January, 2027] Received the <b>2026 AAIS Young Innovator Award</b> from the International Academy of Artificial Intelligence Sciences (AAIS).
 <br><br>
+[April, 2026] Delivered a <b>Keynote Speech</b> titled “A Secure and Efficient Data-Centric Future Internet with Named Data Networking” at the 6th International Conference on Computer Technology, Information Engineering and Electronic Technology(CTIEET 2026), Harbin, China, on 12th December 2026
+<br><br>
 [November, 2026] Our Chinese patent titled "<b>Method and System for 5G Secure Communication Based on Post-Quantum Key Encapsulation and Signatures</b>" was <b>granted</b> on 30th November 2026.
 <br><br>
 [October, 2026] Delivered a <b>Keynote Speech</b> titled “Intelligent Traffic Prediction by Combining Weather and Road Traffic Condition Information: A Deep Learning-Based Approach” at the International Conference on Artificial Intelligence, New Materials and New Energy (AINMNE 2026), Xiangtan, China, on 24th October 2026
